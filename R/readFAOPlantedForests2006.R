@@ -31,6 +31,7 @@ readFAOPlantedForests2006 <- function() {
   }
   out <- out[!is.na(out$country) & !is.na(out$category), ]
   out$country <- toolCountry2isocode(out$country)
+  stopifnot(!anyNA(out$country))
   agg <- stats::aggregate(out[, bins], by = out[, c("country", "category")], FUN = sum)
   long <- data.frame(country = rep(agg$country, length(bins)), category = rep(agg$category, length(bins)),
                      bin = rep(bins, each = nrow(agg)), value = unlist(agg[, bins]))

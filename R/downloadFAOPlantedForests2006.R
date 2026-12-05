@@ -5,6 +5,7 @@
 #' @seealso [madrat::downloadSource()]
 downloadFAOPlantedForests2006 <- function() {
   url <- "https://openknowledge.fao.org/3/bl366e/bl366e.pdf"
+  withr::local_options(timeout = 3600)
   utils::download.file(url, destfile = "FAO_2006_Planted_Forests_Thematic_Study_WP38.pdf", mode = "wb")
   toolPdfText("FAO_2006_Planted_Forests_Thematic_Study_WP38.pdf")   # reading then needs no PDF software
   return(list(url = url,

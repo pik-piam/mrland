@@ -29,6 +29,7 @@ calcNaturalForestShare <- function() {
   natural[part, , ] <- collapseNames(wood[part, , "nonconiferous"]) / irw[part, , ]
   part <- rule$CountryCode[rule$Rule == "sawlogs_nonconiferous"]
   natural[part, , ] <- collapseNames(wood[part, , "sawlogs"]) / irw[part, , ]
+  natural[irw == 0] <- 0
   given <- 0 * irw
   given[rule$CountryCode, , ] <- 1
   stopifnot(natural <= 1)

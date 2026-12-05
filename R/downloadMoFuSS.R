@@ -6,6 +6,7 @@
 #' @seealso [madrat::downloadSource()]
 downloadMoFuSS <- function() {
   url <- "https://zenodo.org/api/records/18865904/files/summary_adm0.csv/content"
+  withr::local_options(timeout = 3600)
   utils::download.file(url, destfile = "summary_adm0.csv", mode = "wb")
   return(list(url = url,
               doi = "10.5281/zenodo.18865904",

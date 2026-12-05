@@ -5,5 +5,6 @@
 #' @author Florian Humpenoeder
 #' @seealso [madrat::readSource()]
 convertMoFuSS <- function(x) {
+  x[is.na(x)] <- 0
   return(toolCountryFill(x, fill = 0, verbosity = 2))
 }
