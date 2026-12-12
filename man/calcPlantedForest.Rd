@@ -10,7 +10,7 @@ calcPlantedForest()
 List of magpie objects with results on country level, weight on country level, unit and description.
 }
 \description{
-Calculates the share of plantations in planted forest
+Share of plantations in planted forest in 1995 (FRA 2025)
 }
 \examples{
 \dontrun{
