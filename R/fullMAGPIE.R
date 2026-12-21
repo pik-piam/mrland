@@ -453,6 +453,8 @@ fullMAGPIE <- function(rev = numeric_version("0.1"), dev = "") {
              outputStatistics = stats, file = "f73_regional_timber_demand.csv")
   calcOutput("ConstructionWoodDemand", aggregate = TRUE, round = 2,
              outputStatistics = stats, file = "f73_construction_wood_demand.cs3")
+  calcOutput("WoodfuelRenewableShare", aggregate = TRUE, round = 3, outputStatistics = stats,
+             file = "f73_woodfuel_nonforest.cs4")
 
   mstools::toolWriteMadratLog()
 }
