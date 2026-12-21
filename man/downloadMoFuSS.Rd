@@ -8,8 +8,8 @@ downloadMoFuSS()
 }
 \description{
 Download the country summary of the MoFuSS global wood fuel simulations 2010 to 2050: wood fuel
-harvest, non-renewable biomass and the fraction of non-renewable biomass (fNRB), the values the UNFCCC
-Methodological Panel uses for default fNRB values.
+harvest, non-renewable biomass and the fraction of non-renewable biomass (fNRB). The national fNRB of 2020 to
+2030 are the default values in the CDM tool TOOL33 (version 3.0, 2025).
 }
 \seealso{
 [madrat::downloadSource()]
